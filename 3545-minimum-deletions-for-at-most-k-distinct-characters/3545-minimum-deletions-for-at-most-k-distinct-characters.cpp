@@ -25,20 +25,24 @@ public:
             // try to delete the letters which are minimum occuring to make
             // unique letters k aabbbccddd, k:2 ---> delete aa, cc  = bbbddd
             int todelete = uniques - k;
-            
+
             sort(freq.begin(), freq.end());
-            for (int i = 0; i < 26; i++) {
-                if (freq[i] == 0)
-                    continue;
-                else {
-                    deletions += freq[i];
-                    todelete--;
-                }
-                if (todelete == 0)
-                    break;
-            }
+            // we leave out last k elements, and take sum of first all to delete
+            // jump to return
+            
+            //-----------MY BRUTE--------
+            // for (int i = 0; i < 26; i++) {
+            //     if (freq[i] == 0)
+            //         continue;
+            //     else {
+            //         deletions += freq[i];
+            //         todelete--;
+            //     }
+            //     if (todelete == 0)
+            //         break;
+            // }
         }
-        return deletions;
-       
+        //return deletions;
+        return accumulate(freq.begin(),freq.end()-k,0) ; // itr of start,itr of end, starting value of sum
     }
 };
