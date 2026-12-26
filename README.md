@@ -102,6 +102,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/OarisaR/Solved-Leetcode-Problems/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/OarisaR/Solved-Leetcode-Problems/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/OarisaR/Solved-Leetcode-Problems/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/OarisaR/Solved-Leetcode-Problems/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3886-sum-of-sortable-integers](https://github.com/OarisaR/Solved-Leetcode-Problems/tree/main/3886-sum-of-sortable-integers/) | Hard |
 ## Math
 | Problem Name | Difficulty |
@@ -163,6 +164,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/OarisaR/Solved-Leetcode-Problems/tree/main/3532-path-existence-queries-in-a-graph-i/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/OarisaR/Solved-Leetcode-Problems/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/OarisaR/Solved-Leetcode-Problems/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/OarisaR/Solved-Leetcode-Problems/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -237,6 +239,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/OarisaR/Solved-Leetcode-Problems/tree/main/3644-maximum-k-to-sort-a-permutation/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/OarisaR/Solved-Leetcode-Problems/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/OarisaR/Solved-Leetcode-Problems/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/OarisaR/Solved-Leetcode-Problems/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/OarisaR/Solved-Leetcode-Problems/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/OarisaR/Solved-Leetcode-Problems/tree/main/3886-sum-of-sortable-integers/) | Hard |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/OarisaR/Solved-Leetcode-Problems/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
@@ -315,6 +318,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/OarisaR/Solved-Leetcode-Problems/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [2161-partition-array-according-to-given-pivot](https://github.com/OarisaR/Solved-Leetcode-Problems/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
 | [3612-process-string-with-special-operations-i](https://github.com/OarisaR/Solved-Leetcode-Problems/tree/main/3612-process-string-with-special-operations-i/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/OarisaR/Solved-Leetcode-Problems/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
